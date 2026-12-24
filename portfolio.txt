@@ -1,0 +1,6 @@
+Stock Portfolio Report
+TCS - 2 shares - Rs. 7000
+Infosys - 3 shares - Rs. 5400
+Wipro - 2 shares - Rs. 1000
+
+Total Investment: Rs. 13400
